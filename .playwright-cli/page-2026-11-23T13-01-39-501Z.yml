@@ -1,0 +1,894 @@
+- main [ref=e2]:
+  - generic [ref=e6]:
+    - generic [ref=e7]:
+      - link "District Home" [ref=e8] [cursor=pointer]:
+        - /url: /
+      - generic [aria-hidden] [ref=e30]: Login
+    - navigation "Primary" [ref=e35]
+  - generic [ref=e43]:
+    - generic [ref=e44]:
+      - generic [ref=e45]: Now trending
+      - generic [ref=e50]:
+        - 'link "The Madras Taproom Rating: 4.4 stars North Indian • ₹2400 for two 5 km | Egmore, Chennai Flat 35% OFF + FLAT ₹175 OFF" [ref=e51] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/the-madras-taproom-egmore
+          - generic [ref=e56]:
+            - generic [ref=e57]: The Madras Taproom
+            - generic [ref=e58]:
+              - 'img "Rating: 4.4 stars" [ref=e60]':
+                - generic [ref=e61]: "4.4"
+              - generic [ref=e65]: North Indian • ₹2400 for two
+            - generic [ref=e66]:
+              - generic [ref=e72]: 5 km
+              - generic [ref=e73]: "|"
+              - generic [ref=e74]: Egmore, Chennai
+            - generic [ref=e75]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "Viraasat Rating: 4.5 stars North Indian • ₹1000 for two 5.3 km | Egmore, Chennai FLAT ₹175 OFF" [ref=e80] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/viraasat-egmore
+          - generic [ref=e85]:
+            - generic [ref=e86]: Viraasat
+            - generic [ref=e87]:
+              - 'img "Rating: 4.5 stars" [ref=e89]':
+                - generic [ref=e90]: "4.5"
+              - generic [ref=e94]: North Indian • ₹1000 for two
+            - generic [ref=e95]:
+              - generic [ref=e101]: 5.3 km
+              - generic [ref=e102]: "|"
+              - generic [ref=e103]: Egmore, Chennai
+            - generic [ref=e104]: FLAT ₹175 OFF
+        - 'link "Enoki Rating: 4.5 stars Chinese • ₹2000 for two 3.4 km | Egmore, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e109] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/enoki-egmore
+          - generic [ref=e114]:
+            - generic [ref=e115]: Enoki
+            - generic [ref=e116]:
+              - 'img "Rating: 4.5 stars" [ref=e118]':
+                - generic [ref=e119]: "4.5"
+              - generic [ref=e123]: Chinese • ₹2000 for two
+            - generic [ref=e124]:
+              - generic [ref=e130]: 3.4 km
+              - generic [ref=e131]: "|"
+              - generic [ref=e132]: Egmore, Chennai
+            - generic [ref=e133]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "Champions Bar Rating: 4.4 stars Indo-Chinese • ₹1000 for two 4 km | Egmore, Chennai Flat 35% OFF + FLAT ₹175 OFF" [ref=e138] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/champions-bar-egmore
+          - generic [ref=e143]:
+            - generic [ref=e144]: Champions Bar
+            - generic [ref=e145]:
+              - 'img "Rating: 4.4 stars" [ref=e147]':
+                - generic [ref=e148]: "4.4"
+              - generic [ref=e152]: Indo-Chinese • ₹1000 for two
+            - generic [ref=e153]:
+              - generic [ref=e159]: 4 km
+              - generic [ref=e160]: "|"
+              - generic [ref=e161]: Egmore, Chennai
+            - generic [ref=e162]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "Waves Bar & Lounge Rating: 4.3 stars North Indian • ₹2600 for two 3.5 km | Ramada By Wyndham, Egmore Flat 40% OFF + FLAT ₹175 OFF" [ref=e167] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/waves-bar-lounge-egmore
+          - generic [ref=e172]:
+            - generic [ref=e173]: Waves Bar & Lounge
+            - generic [ref=e174]:
+              - 'img "Rating: 4.3 stars" [ref=e176]':
+                - generic [ref=e177]: "4.3"
+              - generic [ref=e181]: North Indian • ₹2600 for two
+            - generic [ref=e182]:
+              - generic [ref=e188]: 3.5 km
+              - generic [ref=e189]: "|"
+              - generic [ref=e190]: Ramada By Wyndham, Egmore
+            - generic [ref=e191]: Flat 40% OFF + FLAT ₹175 OFF
+        - 'link "Message In A Bottle Rating: 4.3 stars South Indian • ₹1900 for two 3.4 km | Egmore, Chennai Flat 45% OFF + FLAT ₹175 OFF" [ref=e196] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/message-in-a-bottle-egmore
+          - generic [ref=e201]:
+            - generic [ref=e202]: Message In A Bottle
+            - generic [ref=e203]:
+              - 'img "Rating: 4.3 stars" [ref=e205]':
+                - generic [ref=e206]: "4.3"
+              - generic [ref=e210]: South Indian • ₹1900 for two
+            - generic [ref=e211]:
+              - generic [ref=e217]: 3.4 km
+              - generic [ref=e218]: "|"
+              - generic [ref=e219]: Egmore, Chennai
+            - generic [ref=e220]: Flat 45% OFF + FLAT ₹175 OFF
+        - 'link "Garrison Rating: 4.7 stars North Indian • ₹2700 for two 4.5 km | Egmore, Chennai Flat 40% OFF + Free mocktail + FLAT ₹175 OFF" [ref=e225] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/garrison-2-egmore
+          - generic [ref=e230]:
+            - generic [ref=e231]: Garrison
+            - generic [ref=e232]:
+              - 'img "Rating: 4.7 stars" [ref=e234]':
+                - generic [ref=e235]: "4.7"
+              - generic [ref=e239]: North Indian • ₹2700 for two
+            - generic [ref=e240]:
+              - generic [ref=e246]: 4.5 km
+              - generic [ref=e247]: "|"
+              - generic [ref=e248]: Egmore, Chennai
+            - generic [ref=e249]: Flat 40% OFF + Free mocktail + FLAT ₹175 OFF
+        - 'link "Pa Pa Ya Rating: 4.5 stars Japanese • ₹2200 for two 7.5 km | Nungambakkam, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e254] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/pa-pa-ya-nungambakkam
+          - generic [ref=e259]:
+            - generic [ref=e260]: Pa Pa Ya
+            - generic [ref=e261]:
+              - 'img "Rating: 4.5 stars" [ref=e263]':
+                - generic [ref=e264]: "4.5"
+              - generic [ref=e268]: Japanese • ₹2200 for two
+            - generic [ref=e269]:
+              - generic [ref=e275]: 7.5 km
+              - generic [ref=e276]: "|"
+              - generic [ref=e277]: Nungambakkam, Chennai
+            - generic [ref=e278]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "Sterling By Madras Square Rating: 4.5 stars Continental • ₹2300 for two 7.8 km | Nungambakkam, Chennai Flat 35% OFF + FLAT ₹175 OFF" [ref=e283] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/sterling-by-madras-square-nungambakkam
+          - generic [ref=e288]:
+            - generic [ref=e289]: Sterling By Madras Square
+            - generic [ref=e290]:
+              - 'img "Rating: 4.5 stars" [ref=e292]':
+                - generic [ref=e293]: "4.5"
+              - generic [ref=e297]: Continental • ₹2300 for two
+            - generic [ref=e298]:
+              - generic [ref=e304]: 7.8 km
+              - generic [ref=e305]: "|"
+              - generic [ref=e306]: Nungambakkam, Chennai
+            - generic [ref=e307]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "The Entrance Cafe Rating: 4.6 stars Continental • ₹1400 for two 6.2 km | Kilpauk, Chennai Flat 20% OFF + FLAT ₹175 OFF" [ref=e312] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/the-entrance-cafe-kilpauk
+          - generic [ref=e317]:
+            - generic [ref=e318]: The Entrance Cafe
+            - generic [ref=e319]:
+              - 'img "Rating: 4.6 stars" [ref=e321]':
+                - generic [ref=e322]: "4.6"
+              - generic [ref=e326]: Continental • ₹1400 for two
+            - generic [ref=e327]:
+              - generic [ref=e333]: 6.2 km
+              - generic [ref=e334]: "|"
+              - generic [ref=e335]: Kilpauk, Chennai
+            - generic [ref=e336]: Flat 20% OFF + FLAT ₹175 OFF
+        - 'link "SOS - Same Old Story Rating: 4.3 stars Continental • ₹3200 for two 6.4 km | Greams Road Flat 50% OFF + FLAT ₹175 OFF" [ref=e341] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/sos-same-old-story-thousand-lights
+          - generic [ref=e346]:
+            - generic [ref=e347]: SOS - Same Old Story
+            - generic [ref=e348]:
+              - 'img "Rating: 4.3 stars" [ref=e350]':
+                - generic [ref=e351]: "4.3"
+              - generic [ref=e355]: Continental • ₹3200 for two
+            - generic [ref=e356]:
+              - generic [ref=e362]: 6.4 km
+              - generic [ref=e363]: "|"
+              - generic [ref=e364]: Greams Road
+            - generic [ref=e365]: Flat 50% OFF + FLAT ₹175 OFF
+        - 'link "Secret Story Rating: 4.2 stars Asian • ₹2500 for two 6.5 km | Nungambakkam, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e370] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/secret-story-nungambakkam
+          - generic [ref=e375]:
+            - generic [ref=e376]: Secret Story
+            - generic [ref=e377]:
+              - 'img "Rating: 4.2 stars" [ref=e379]':
+                - generic [ref=e380]: "4.2"
+              - generic [ref=e384]: Asian • ₹2500 for two
+            - generic [ref=e385]:
+              - generic [ref=e391]: 6.5 km
+              - generic [ref=e392]: "|"
+              - generic [ref=e393]: Nungambakkam, Chennai
+            - generic [ref=e394]: Flat 30% OFF + FLAT ₹175 OFF
+    - generic [ref=e399]:
+      - generic [ref=e400]: Top Tamil movies near you
+      - generic [ref=e404]:
+        - 'link "O.M: Operation Mole O.M: Operation Mole UA16+ | Tamil" [ref=e405] [cursor=pointer]':
+          - /url: https://www.district.in/movies/o-m-operation-mole-movie-tickets-MV225928
+          - generic [ref=e407]:
+            - 'img "O.M: Operation Mole" [ref=e408]'
+            - generic [ref=e409]:
+              - 'heading "O.M: Operation Mole" [level=5] [ref=e410]'
+              - generic [ref=e411]: UA16+ | Tamil
+        - link "Ramayana Ramayana U | Tamil and 2 more" [ref=e412] [cursor=pointer]:
+          - /url: https://www.district.in/movies/ramayana-movie-tickets-MV176276
+          - generic [ref=e414]:
+            - img "Ramayana" [ref=e415]
+            - generic [ref=e416]:
+              - heading "Ramayana" [level=5] [ref=e417]
+              - generic [ref=e418]: U | Tamil and 2 more
+        - link "Scene Scene UA16+ | Tamil" [ref=e419] [cursor=pointer]:
+          - /url: https://www.district.in/movies/scene-movie-tickets-MV233181
+          - generic [ref=e421]:
+            - img "Scene" [ref=e422]
+            - generic [ref=e423]:
+              - heading "Scene" [level=5] [ref=e424]
+              - generic [ref=e425]: UA16+ | Tamil
+        - link "AOT AOT UA13+ | Tamil" [ref=e426] [cursor=pointer]:
+          - /url: https://www.district.in/movies/aot-movie-tickets-MV239967
+          - generic [ref=e428]:
+            - img "AOT" [ref=e429]
+            - generic [ref=e430]:
+              - heading "AOT" [level=5] [ref=e431]
+              - generic [ref=e432]: UA13+ | Tamil
+    - generic [ref=e433]:
+      - generic [ref=e434]: Events happening at venues near you
+      - generic [ref=e439]:
+        - link "Koox | Novotel Chennai, Nandanam 9.2 km • Novotel Chennai, Nandanam Next Up Momiji Matsuri Mon, 23 Nov – Fri, 27 Nov, 12:30 PM" [ref=e440] [cursor=pointer]:
+          - /url: /events/koox-novotel-chennai-nandanam19196511/venue-guide
+          - generic [ref=e443]:
+            - generic [ref=e444]:
+              - generic [ref=e445]: Koox | Novotel Chennai, Nandanam
+              - generic [ref=e446]: 9.2 km • Novotel Chennai, Nandanam
+            - generic [ref=e447]:
+              - generic [ref=e448]: Next Up
+              - generic [ref=e449]: Momiji Matsuri
+              - generic [ref=e450]: Mon, 23 Nov – Fri, 27 Nov, 12:30 PM
+        - link "Jekyll and Hyde | Porur, Chennai 17.7 km • Porur, Chennai Next Up Evergreen Tamizh Retro Raagam with MJ Sri Ram - Copy Sat, 28 Nov, 7:00 PM" [ref=e451] [cursor=pointer]:
+          - /url: /events/jekyll-and-hyde-porur-chennai22056643/venue-guide
+          - generic [ref=e454]:
+            - generic [ref=e455]:
+              - generic [ref=e456]: Jekyll and Hyde | Porur, Chennai
+              - generic [ref=e457]: 17.7 km • Porur, Chennai
+            - generic [ref=e458]:
+              - generic [ref=e459]: Next Up
+              - generic [ref=e460]: Evergreen Tamizh Retro Raagam with MJ Sri Ram - Copy
+              - generic [ref=e461]: Sat, 28 Nov, 7:00 PM
+        - link "Secret Story | Nungambakkam, Chennai 6.5 km • Nungambakkam, Chennai Next Up Major Minor Live in Chennai Sat, 28 Nov, 8:00 PM" [ref=e462] [cursor=pointer]:
+          - /url: /events/secret-story-nungambakkam-chennai20420088/venue-guide
+          - generic [ref=e465]:
+            - generic [ref=e466]:
+              - generic [ref=e467]: Secret Story | Nungambakkam, Chennai
+              - generic [ref=e468]: 6.5 km • Nungambakkam, Chennai
+            - generic [ref=e469]:
+              - generic [ref=e470]: Next Up
+              - generic [ref=e471]: Major Minor Live in Chennai
+              - generic [ref=e472]: Sat, 28 Nov, 8:00 PM
+        - link "Airtel Arena 290.1 km • Survey No - 147/15, Taluk, near Embassy Riding School, Jala Hobali, Yelahanka, Tharahunise, Bengaluru, Karnataka 562157, India Next Up Gorillaz The Mountain Tour 2027 | Bengaluru Sat, 23 Jan, 6:00 PM" [ref=e473] [cursor=pointer]:
+          - /url: /events/terraform-arena-yelahanka-bengaluru/venue-guide
+          - generic [ref=e476]:
+            - generic [ref=e477]:
+              - generic [ref=e478]: Airtel Arena
+              - generic [ref=e479]: 290.1 km • Survey No - 147/15, Taluk, near Embassy Riding School, Jala Hobali, Yelahanka, Tharahunise, Bengaluru, Karnataka 562157, India
+            - generic [ref=e480]:
+              - generic [ref=e481]: Next Up
+              - generic [ref=e482]: Gorillaz The Mountain Tour 2027 | Bengaluru
+              - generic [ref=e483]: Sat, 23 Jan, 6:00 PM
+    - generic [ref=e484]:
+      - generic [ref=e485]: Explore music events near you
+      - generic [ref=e491]:
+        - 'link "Mira : Chapter 1 - Vaigai To Gangai : Kirtan By Swagatha S. Krishnan Victoria Public Hall, Chennai Mira : Chapter 1 - Vaigai To Gangai : Kirtan By Swagatha S. Krishnan Sat, 28 Nov, 6:00 PM" [ref=e492] [cursor=pointer]':
+          - /url: https://www.district.in/events/mira-chapter-1-vaigai-to-ganagai-kirtan-by-swagatha-s-krishnan-nov28-2026-buy-tickets
+          - generic [ref=e494]:
+            - 'img "Mira : Chapter 1 - Vaigai To Gangai : Kirtan By Swagatha S. Krishnan" [ref=e496]'
+            - generic [ref=e497]:
+              - generic [ref=e498]: Victoria Public Hall, Chennai
+              - generic [ref=e503]: "Mira : Chapter 1 - Vaigai To Gangai : Kirtan By Swagatha S. Krishnan"
+              - generic [ref=e504]: Sat, 28 Nov, 6:00 PM
+        - link "Groovejet Bay 146 - The Savera Hotel | The Savera Hotel, RK Salai (Cathedral Road), Chennai Groovejet Fri, 27 Nov, 8:45 PM" [ref=e505] [cursor=pointer]:
+          - /url: https://www.district.in/events/groovejet-nov27-2026-buy-tickets
+          - generic [ref=e507]:
+            - img "Groovejet" [ref=e509]
+            - generic [ref=e510]:
+              - generic [ref=e511]: Bay 146 - The Savera Hotel | The Savera Hotel, RK Salai (Cathedral Road), Chennai
+              - generic [ref=e516]: Groovejet
+              - generic [ref=e517]: Fri, 27 Nov, 8:45 PM
+        - link "The Kaadhalist - An Intimate Musical Experience Teynampet, Chennai The Kaadhalist - An Intimate Musical Experience Sun, 29 Nov, 7:30 PM" [ref=e518] [cursor=pointer]:
+          - /url: https://www.district.in/events/the-kaadhalist-an-intimate-musical-experience-nov29-2026-buy-tickets
+          - generic [ref=e520]:
+            - img "The Kaadhalist - An Intimate Musical Experience" [ref=e522]
+            - generic [ref=e523]:
+              - generic [ref=e524]: Teynampet, Chennai
+              - generic [ref=e529]: The Kaadhalist - An Intimate Musical Experience
+              - generic [ref=e530]: Sun, 29 Nov, 7:30 PM
+        - link "Kadhal Oru Vambu Da | High on Music Medai - The Stage, Chennai Kadhal Oru Vambu Da | High on Music Sat, 05 Dec, 7:00 PM" [ref=e531] [cursor=pointer]:
+          - /url: https://www.district.in/events/kadhal-oru-vambu-da-high-on-music-dec5-2026-buy-tickets
+          - generic [ref=e533]:
+            - img "Kadhal Oru Vambu Da | High on Music" [ref=e535]
+            - generic [ref=e536]:
+              - generic [ref=e537]: Medai - The Stage, Chennai
+              - generic [ref=e542]: Kadhal Oru Vambu Da | High on Music
+              - generic [ref=e543]: Sat, 05 Dec, 7:00 PM
+        - link "YMCA College Of Physical Education , Chennai Shreya Ghoshal - The Unstoppable India Tour | Chennai Sat, 20 Mar, 6:00 PM" [ref=e544] [cursor=pointer]:
+          - /url: https://www.district.in/events/shreya-ghoshal-the-unstoppable-india-tour-chennai-buy-tickets
+          - generic [ref=e549]:
+            - generic [ref=e550]: YMCA College Of Physical Education , Chennai
+            - generic [ref=e555]: Shreya Ghoshal - The Unstoppable India Tour | Chennai
+            - generic [ref=e556]: Sat, 20 Mar, 6:00 PM
+        - link "Copper Chimney, Chennai Copper Chimney Velachery, Live Music Sat, 28 Nov – Sun, 29 Nov, 7:00 PM" [ref=e557] [cursor=pointer]:
+          - /url: https://www.district.in/events/copper-chimney-velachery-live-music-jul3-2026-buy-tickets
+          - generic [ref=e562]:
+            - generic [ref=e563]: Copper Chimney, Chennai
+            - generic [ref=e568]: Copper Chimney Velachery, Live Music
+            - generic [ref=e569]: Sat, 28 Nov – Sun, 29 Nov, 7:00 PM
+        - link "Evergreen Tamizh Retro Raagam with MJ Sri Ram - Copy Jekyll and Hyde | Porur, Chennai, Chennai Evergreen Tamizh Retro Raagam with MJ Sri Ram - Copy Sat, 28 Nov, 7:00 PM" [ref=e570] [cursor=pointer]:
+          - /url: https://www.district.in/events/evergreen-tamizh-retro-raagam-with-mj-sri-ram-copy-nov28-2026-buy-tickets
+          - generic [ref=e572]:
+            - img "Evergreen Tamizh Retro Raagam with MJ Sri Ram - Copy" [ref=e574]
+            - generic [ref=e575]:
+              - generic [ref=e576]: Jekyll and Hyde | Porur, Chennai, Chennai
+              - generic [ref=e581]: Evergreen Tamizh Retro Raagam with MJ Sri Ram - Copy
+              - generic [ref=e582]: Sat, 28 Nov, 7:00 PM
+        - link "Throwback Tamil Night with Playback Singer Satyan The Goat Pub & Dining | Porur, Chennai, Chennai Throwback Tamil Night with Playback Singer Satyan Sat, 28 Nov, 7:00 PM" [ref=e583] [cursor=pointer]:
+          - /url: https://www.district.in/events/throwback-tamil-night-with-playback-singer-satyan-nov28-2026-buy-tickets
+          - generic [ref=e585]:
+            - img "Throwback Tamil Night with Playback Singer Satyan" [ref=e587]
+            - generic [ref=e588]:
+              - generic [ref=e589]: The Goat Pub & Dining | Porur, Chennai, Chennai
+              - generic [ref=e594]: Throwback Tamil Night with Playback Singer Satyan
+              - generic [ref=e595]: Sat, 28 Nov, 7:00 PM
+        - link "Chennai's First Ever Night Theme Park Party - VGP Wonder World VGP Wonder World, Chennai Chennai's First Ever Night Theme Park Party - VGP Wonder World Every Sat, 6:00 PM to 11:00 PM" [ref=e596] [cursor=pointer]:
+          - /url: https://www.district.in/events/chennais-first-ever-night-theme-park-party-vgp-wonder-world-apr18-2026-buy-tickets
+          - generic [ref=e598]:
+            - img "Chennai's First Ever Night Theme Park Party - VGP Wonder World" [ref=e600]
+            - generic [ref=e601]:
+              - generic [ref=e602]: VGP Wonder World, Chennai
+              - generic [ref=e607]: Chennai's First Ever Night Theme Park Party - VGP Wonder World
+              - generic [ref=e608]: Every Sat, 6:00 PM to 11:00 PM
+    - generic [ref=e609]:
+      - generic [ref=e610]: Curated for you
+      - generic [ref=e615]:
+        - 'link "North East Kitchen North East Kitchen Rating: 4.6 stars Korean, Indo-Chinese • ₹1200 for two 5.4 km | Egmore, Chennai" [ref=e616] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/north-east-kitchen-egmore
+          - generic [ref=e618]:
+            - img "North East Kitchen" [ref=e620]
+            - generic [ref=e621]:
+              - generic [ref=e622]: North East Kitchen
+              - generic [ref=e623]:
+                - 'img "Rating: 4.6 stars" [ref=e625]':
+                  - generic [ref=e626]: "4.6"
+                - generic [ref=e630]: Korean, Indo-Chinese • ₹1200 for two
+              - generic [ref=e631]:
+                - generic [ref=e637]: 5.4 km
+                - generic [ref=e638]: "|"
+                - generic [ref=e639]: Egmore, Chennai
+        - 'link "Aeseo Aeseo Rating: 4.6 stars Korean • ₹2300 for two 11.5 km | RA Puram, Chennai" [ref=e640] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/aeseo-2-ra-puram
+          - generic [ref=e642]:
+            - img "Aeseo" [ref=e644]
+            - generic [ref=e645]:
+              - generic [ref=e646]: Aeseo
+              - generic [ref=e647]:
+                - 'img "Rating: 4.6 stars" [ref=e649]':
+                  - generic [ref=e650]: "4.6"
+                - generic [ref=e654]: Korean • ₹2300 for two
+              - generic [ref=e655]:
+                - generic [ref=e661]: 11.5 km
+                - generic [ref=e662]: "|"
+                - generic [ref=e663]: RA Puram, Chennai
+        - 'link "Samchon Bunsik Samchon Bunsik Rating: 4.2 stars Korean • ₹1800 for two 16.1 km | Thiruvanmiyur, Chennai" [ref=e664] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/samchon-bunsik-thiruvanmiyur
+          - generic [ref=e666]:
+            - img "Samchon Bunsik" [ref=e668]
+            - generic [ref=e669]:
+              - generic [ref=e670]: Samchon Bunsik
+              - generic [ref=e671]:
+                - 'img "Rating: 4.2 stars" [ref=e673]':
+                  - generic [ref=e674]: "4.2"
+                - generic [ref=e678]: Korean • ₹1800 for two
+              - generic [ref=e679]:
+                - generic [ref=e685]: 16.1 km
+                - generic [ref=e686]: "|"
+                - generic [ref=e687]: Thiruvanmiyur, Chennai
+        - 'link "Bunsik Bites Bunsik Bites Rating: 4.5 stars Korean, Japanese • ₹1700 for two 18.2 km | Valasaravakkam, Chennai" [ref=e688] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/bunsik-bites-valasaravakkam
+          - generic [ref=e690]:
+            - img "Bunsik Bites" [ref=e692]
+            - generic [ref=e693]:
+              - generic [ref=e694]: Bunsik Bites
+              - generic [ref=e695]:
+                - 'img "Rating: 4.5 stars" [ref=e697]':
+                  - generic [ref=e698]: "4.5"
+                - generic [ref=e702]: Korean, Japanese • ₹1700 for two
+              - generic [ref=e703]:
+                - generic [ref=e709]: 18.2 km
+                - generic [ref=e710]: "|"
+                - generic [ref=e711]: Valasaravakkam, Chennai
+        - 'link "Hotel Onis Hotel Onis Rating: 4.1 stars Korean • ₹2300 for two 13.2 km | Saidapet, Chennai" [ref=e712] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/hotel-onis-saidapet
+          - generic [ref=e714]:
+            - img "Hotel Onis" [ref=e716]
+            - generic [ref=e717]:
+              - generic [ref=e718]: Hotel Onis
+              - generic [ref=e719]:
+                - 'img "Rating: 4.1 stars" [ref=e721]':
+                  - generic [ref=e722]: "4.1"
+                - generic [ref=e726]: Korean • ₹2300 for two
+              - generic [ref=e727]:
+                - generic [ref=e733]: 13.2 km
+                - generic [ref=e734]: "|"
+                - generic [ref=e735]: Saidapet, Chennai
+        - 'link "Kim''s BBQ Kim''s BBQ Rating: 4.7 stars Korean • ₹2200 for two 10.3 km | Kotturpuram, Chennai FLAT ₹175 OFF" [ref=e736] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/kims-bbq-kotturpuram
+          - generic [ref=e738]:
+            - img "Kim's BBQ" [ref=e740]
+            - generic [ref=e741]:
+              - generic [ref=e742]: Kim's BBQ
+              - generic [ref=e743]:
+                - 'img "Rating: 4.7 stars" [ref=e745]':
+                  - generic [ref=e746]: "4.7"
+                - generic [ref=e750]: Korean • ₹2200 for two
+              - generic [ref=e751]:
+                - generic [ref=e757]: 10.3 km
+                - generic [ref=e758]: "|"
+                - generic [ref=e759]: Kotturpuram, Chennai
+              - generic [ref=e760]: FLAT ₹175 OFF
+        - 'link "Lepcha Restaurant Lepcha Restaurant Rating: 4.8 stars Korean, Indo-Chinese • ₹1000 for two 19.8 km | Thuraipakkam, Chennai Flat 15% OFF + FLAT ₹175 OFF" [ref=e765] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/lepcha-restaurant-thuraipakkam
+          - generic [ref=e767]:
+            - img "Lepcha Restaurant" [ref=e769]
+            - generic [ref=e770]:
+              - generic [ref=e771]: Lepcha Restaurant
+              - generic [ref=e772]:
+                - 'img "Rating: 4.8 stars" [ref=e774]':
+                  - generic [ref=e775]: "4.8"
+                - generic [ref=e779]: Korean, Indo-Chinese • ₹1000 for two
+              - generic [ref=e780]:
+                - generic [ref=e786]: 19.8 km
+                - generic [ref=e787]: "|"
+                - generic [ref=e788]: Thuraipakkam, Chennai
+              - generic [ref=e789]: Flat 15% OFF + FLAT ₹175 OFF
+        - 'link "Another Kitchen Another Kitchen Rating: 4.7 stars Korean, Japanese • ₹2000 for two 13 km | Adyar, Chennai FLAT ₹175 OFF" [ref=e794] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/another-kitchen-adyar
+          - generic [ref=e796]:
+            - img "Another Kitchen" [ref=e798]
+            - generic [ref=e799]:
+              - generic [ref=e800]: Another Kitchen
+              - generic [ref=e801]:
+                - 'img "Rating: 4.7 stars" [ref=e803]':
+                  - generic [ref=e804]: "4.7"
+                - generic [ref=e808]: Korean, Japanese • ₹2000 for two
+              - generic [ref=e809]:
+                - generic [ref=e815]: 13 km
+                - generic [ref=e816]: "|"
+                - generic [ref=e817]: Adyar, Chennai
+              - generic [ref=e818]: FLAT ₹175 OFF
+        - 'link "Meet us in the Middle Meet us in the Middle Rating: 4.1 stars Korean, American • ₹600 for two 13.8 km | 4Th Main Road Flat 10% OFF + FLAT ₹175 OFF" [ref=e823] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/meet-us-in-the-middle-adyar
+          - generic [ref=e825]:
+            - img "Meet us in the Middle" [ref=e827]
+            - generic [ref=e828]:
+              - generic [ref=e829]: Meet us in the Middle
+              - generic [ref=e830]:
+                - 'img "Rating: 4.1 stars" [ref=e832]':
+                  - generic [ref=e833]: "4.1"
+                - generic [ref=e837]: Korean, American • ₹600 for two
+              - generic [ref=e838]:
+                - generic [ref=e844]: 13.8 km
+                - generic [ref=e845]: "|"
+                - generic [ref=e846]: 4Th Main Road
+              - generic [ref=e847]: Flat 10% OFF + FLAT ₹175 OFF
+    - generic [ref=e852]:
+      - generic [ref=e853]: Family feasts
+      - generic [ref=e858]:
+        - 'link "Symphony Symphony Rating: 4 stars North Indian • ₹2000 for two 3.5 km | Ramada By Wyndham, Egmore Flat 50% OFF + FLAT ₹175 OFF" [ref=e859] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/symphony-egmore
+          - generic [ref=e861]:
+            - img "Symphony" [ref=e863]
+            - generic [ref=e864]:
+              - generic [ref=e865]: Symphony
+              - generic [ref=e866]:
+                - 'img "Rating: 4 stars" [ref=e868]':
+                  - generic [ref=e869]: "4.0"
+                - generic [ref=e873]: North Indian • ₹2000 for two
+              - generic [ref=e874]:
+                - generic [ref=e880]: 3.5 km
+                - generic [ref=e881]: "|"
+                - generic [ref=e882]: Ramada By Wyndham, Egmore
+              - generic [ref=e883]: Flat 50% OFF + FLAT ₹175 OFF
+        - 'link "Babal Da Punjabi Dabha Babal Da Punjabi Dabha Rating: 4.5 stars North Indian • ₹900 for two 4.3 km | Egmore, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e888] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/babal-da-punjabi-dabha-egmore
+          - generic [ref=e890]:
+            - img "Babal Da Punjabi Dabha" [ref=e892]
+            - generic [ref=e893]:
+              - generic [ref=e894]: Babal Da Punjabi Dabha
+              - generic [ref=e895]:
+                - 'img "Rating: 4.5 stars" [ref=e897]':
+                  - generic [ref=e898]: "4.5"
+                - generic [ref=e902]: North Indian • ₹900 for two
+              - generic [ref=e903]:
+                - generic [ref=e909]: 4.3 km
+                - generic [ref=e910]: "|"
+                - generic [ref=e911]: Egmore, Chennai
+              - generic [ref=e912]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "The Patiala House The Patiala House Rating: 4.4 stars Indo-Chinese • ₹700 for two 5.5 km | Egmore, Chennai FLAT ₹175 OFF" [ref=e917] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/the-patiala-house-egmore
+          - generic [ref=e919]:
+            - img "The Patiala House" [ref=e921]
+            - generic [ref=e922]:
+              - generic [ref=e923]: The Patiala House
+              - generic [ref=e924]:
+                - 'img "Rating: 4.4 stars" [ref=e926]':
+                  - generic [ref=e927]: "4.4"
+                - generic [ref=e931]: Indo-Chinese • ₹700 for two
+              - generic [ref=e932]:
+                - generic [ref=e938]: 5.5 km
+                - generic [ref=e939]: "|"
+                - generic [ref=e940]: Egmore, Chennai
+              - generic [ref=e941]: FLAT ₹175 OFF
+        - 'link "Zaika Zest Zaika Zest Rating: 4.3 stars North Indian • ₹1100 for two 5.8 km | Nungambakkam, Chennai Flat 25% OFF + FLAT ₹175 OFF" [ref=e946] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/zaika-zest-nungambakkam
+          - generic [ref=e948]:
+            - img "Zaika Zest" [ref=e950]
+            - generic [ref=e951]:
+              - generic [ref=e952]: Zaika Zest
+              - generic [ref=e953]:
+                - 'img "Rating: 4.3 stars" [ref=e955]':
+                  - generic [ref=e956]: "4.3"
+                - generic [ref=e960]: North Indian • ₹1100 for two
+              - generic [ref=e961]:
+                - generic [ref=e967]: 5.8 km
+                - generic [ref=e968]: "|"
+                - generic [ref=e969]: Nungambakkam, Chennai
+              - generic [ref=e970]: Flat 25% OFF + FLAT ₹175 OFF
+        - 'link "Truly Herbivore Truly Herbivore Rating: 4.2 stars South Indian • ₹1800 for two 6.6 km | Kilpauk, Chennai Flat 20% OFF + FLAT ₹175 OFF" [ref=e975] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/truly-herbivore-kilpauk
+          - generic [ref=e977]:
+            - img "Truly Herbivore" [ref=e979]
+            - generic [ref=e980]:
+              - generic [ref=e981]: Truly Herbivore
+              - generic [ref=e982]:
+                - 'img "Rating: 4.2 stars" [ref=e984]':
+                  - generic [ref=e985]: "4.2"
+                - generic [ref=e989]: South Indian • ₹1800 for two
+              - generic [ref=e990]:
+                - generic [ref=e996]: 6.6 km
+                - generic [ref=e997]: "|"
+                - generic [ref=e998]: Kilpauk, Chennai
+              - generic [ref=e999]: Flat 20% OFF + FLAT ₹175 OFF
+        - 'link "Aloe Aloe Rating: 4.6 stars North Indian • ₹1400 for two 6.8 km | Nungambakkam, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e1004] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/aloe-nungambakkam
+          - generic [ref=e1006]:
+            - img "Aloe" [ref=e1008]
+            - generic [ref=e1009]:
+              - generic [ref=e1010]: Aloe
+              - generic [ref=e1011]:
+                - 'img "Rating: 4.6 stars" [ref=e1013]':
+                  - generic [ref=e1014]: "4.6"
+                - generic [ref=e1018]: North Indian • ₹1400 for two
+              - generic [ref=e1019]:
+                - generic [ref=e1025]: 6.8 km
+                - generic [ref=e1026]: "|"
+                - generic [ref=e1027]: Nungambakkam, Chennai
+              - generic [ref=e1028]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "Lotus - The Park Lotus - The Park Rating: 4.5 stars Chinese • ₹4600 for two 7 km | The Park, Nungambakkam Flat 25% OFF + FLAT ₹175 OFF" [ref=e1033] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/lotus-the-park-nungambakkam
+          - generic [ref=e1035]:
+            - img "Lotus - The Park" [ref=e1037]
+            - generic [ref=e1038]:
+              - generic [ref=e1039]: Lotus - The Park
+              - generic [ref=e1040]:
+                - 'img "Rating: 4.5 stars" [ref=e1042]':
+                  - generic [ref=e1043]: "4.5"
+                - generic [ref=e1047]: Chinese • ₹4600 for two
+              - generic [ref=e1048]:
+                - generic [ref=e1054]: 7 km
+                - generic [ref=e1055]: "|"
+                - generic [ref=e1056]: The Park, Nungambakkam
+              - generic [ref=e1057]: Flat 25% OFF + FLAT ₹175 OFF
+        - 'link "Locofeast Locofeast Rating: 4.2 stars North Indian • ₹1000 for two 7.1 km | Nungambakkam, Chennai Flat 20% OFF + FLAT ₹175 OFF" [ref=e1062] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/locofeast-nungambakkam
+          - generic [ref=e1064]:
+            - img "Locofeast" [ref=e1066]
+            - generic [ref=e1067]:
+              - generic [ref=e1068]: Locofeast
+              - generic [ref=e1069]:
+                - 'img "Rating: 4.2 stars" [ref=e1071]':
+                  - generic [ref=e1072]: "4.2"
+                - generic [ref=e1076]: North Indian • ₹1000 for two
+              - generic [ref=e1077]:
+                - generic [ref=e1083]: 7.1 km
+                - generic [ref=e1084]: "|"
+                - generic [ref=e1085]: Nungambakkam, Chennai
+              - generic [ref=e1086]: Flat 20% OFF + FLAT ₹175 OFF
+        - 'link "Thulsi Thulsi Rating: 4.4 stars North Indian • ₹1500 for two 7.5 km | Harrisons Hotel, Nungambakkam Flat 30% OFF + FLAT ₹175 OFF" [ref=e1091] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/thulsi-nungambakkam
+          - generic [ref=e1093]:
+            - img "Thulsi" [ref=e1095]
+            - generic [ref=e1096]:
+              - generic [ref=e1097]: Thulsi
+              - generic [ref=e1098]:
+                - 'img "Rating: 4.4 stars" [ref=e1100]':
+                  - generic [ref=e1101]: "4.4"
+                - generic [ref=e1105]: North Indian • ₹1500 for two
+              - generic [ref=e1106]:
+                - generic [ref=e1112]: 7.5 km
+                - generic [ref=e1113]: "|"
+                - generic [ref=e1114]: Harrisons Hotel, Nungambakkam
+              - generic [ref=e1115]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "Vivaha Bhojanambu Vivaha Bhojanambu Rating: 3.9 stars South Indian • ₹1700 for two 7.8 km | Nungambakkam, Chennai Flat 35% OFF + FLAT ₹175 OFF" [ref=e1120] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/vivaha-bhojanambu-nungambakkam
+          - generic [ref=e1122]:
+            - img "Vivaha Bhojanambu" [ref=e1124]
+            - generic [ref=e1125]:
+              - generic [ref=e1126]: Vivaha Bhojanambu
+              - generic [ref=e1127]:
+                - 'img "Rating: 3.9 stars" [ref=e1129]':
+                  - generic [ref=e1130]: "3.9"
+                - generic [ref=e1134]: South Indian • ₹1700 for two
+              - generic [ref=e1135]:
+                - generic [ref=e1141]: 7.8 km
+                - generic [ref=e1142]: "|"
+                - generic [ref=e1143]: Nungambakkam, Chennai
+              - generic [ref=e1144]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "Bay 146 - The Savera Hotel Bay 146 - The Savera Hotel Rating: 4.2 stars North Indian • ₹1600 for two 7.9 km | The Savera Flat 20% OFF + FLAT ₹175 OFF" [ref=e1149] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/bay-146-the-savera-hotel-mylapore
+          - generic [ref=e1151]:
+            - img "Bay 146 - The Savera Hotel" [ref=e1153]
+            - generic [ref=e1154]:
+              - generic [ref=e1155]: Bay 146 - The Savera Hotel
+              - generic [ref=e1156]:
+                - 'img "Rating: 4.2 stars" [ref=e1158]':
+                  - generic [ref=e1159]: "4.2"
+                - generic [ref=e1163]: North Indian • ₹1600 for two
+              - generic [ref=e1164]:
+                - generic [ref=e1170]: 7.9 km
+                - generic [ref=e1171]: "|"
+                - generic [ref=e1172]: The Savera
+              - generic [ref=e1173]: Flat 20% OFF + FLAT ₹175 OFF
+        - 'link "Urban Spatula Urban Spatula Rating: 4.5 stars North Indian • ₹1300 for two 8 km | Anna Nagar East, Chennai Flat 15% OFF + FLAT ₹175 OFF" [ref=e1178] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/urban-spatula-anna-nagar-east
+          - generic [ref=e1180]:
+            - img "Urban Spatula" [ref=e1182]
+            - generic [ref=e1183]:
+              - generic [ref=e1184]: Urban Spatula
+              - generic [ref=e1185]:
+                - 'img "Rating: 4.5 stars" [ref=e1187]':
+                  - generic [ref=e1188]: "4.5"
+                - generic [ref=e1192]: North Indian • ₹1300 for two
+              - generic [ref=e1193]:
+                - generic [ref=e1199]: 8 km
+                - generic [ref=e1200]: "|"
+                - generic [ref=e1201]: Anna Nagar East, Chennai
+              - generic [ref=e1202]: Flat 15% OFF + FLAT ₹175 OFF
+    - generic [ref=e1207]:
+      - generic [ref=e1208]: Drink and Dine
+      - generic [ref=e1213]:
+        - 'link "Waves Bar & Lounge Waves Bar & Lounge Rating: 4.3 stars North Indian • ₹2600 for two 3.5 km | Ramada By Wyndham, Egmore Flat 40% OFF + FLAT ₹175 OFF" [ref=e1214] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/waves-bar-lounge-egmore
+          - generic [ref=e1216]:
+            - img "Waves Bar & Lounge" [ref=e1218]
+            - generic [ref=e1219]:
+              - generic [ref=e1220]: Waves Bar & Lounge
+              - generic [ref=e1221]:
+                - 'img "Rating: 4.3 stars" [ref=e1223]':
+                  - generic [ref=e1224]: "4.3"
+                - generic [ref=e1228]: North Indian • ₹2600 for two
+              - generic [ref=e1229]:
+                - generic [ref=e1235]: 3.5 km
+                - generic [ref=e1236]: "|"
+                - generic [ref=e1237]: Ramada By Wyndham, Egmore
+              - generic [ref=e1238]: Flat 40% OFF + FLAT ₹175 OFF
+        - 'link "Champions Bar Champions Bar Rating: 4.4 stars Indo-Chinese • ₹1000 for two 4 km | Egmore, Chennai Flat 35% OFF + FLAT ₹175 OFF" [ref=e1243] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/champions-bar-egmore
+          - generic [ref=e1245]:
+            - img "Champions Bar" [ref=e1247]
+            - generic [ref=e1248]:
+              - generic [ref=e1249]: Champions Bar
+              - generic [ref=e1250]:
+                - 'img "Rating: 4.4 stars" [ref=e1252]':
+                  - generic [ref=e1253]: "4.4"
+                - generic [ref=e1257]: Indo-Chinese • ₹1000 for two
+              - generic [ref=e1258]:
+                - generic [ref=e1264]: 4 km
+                - generic [ref=e1265]: "|"
+                - generic [ref=e1266]: Egmore, Chennai
+              - generic [ref=e1267]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "Fuel Resto Bar Fuel Resto Bar Rating: 4 stars North Indian • ₹1500 for two 5.7 km | Kilpauk, Chennai Flat 20% OFF + FLAT ₹175 OFF" [ref=e1272] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/fuel-resto-bar-kilpauk
+          - generic [ref=e1274]:
+            - img "Fuel Resto Bar" [ref=e1276]
+            - generic [ref=e1277]:
+              - generic [ref=e1278]: Fuel Resto Bar
+              - generic [ref=e1279]:
+                - 'img "Rating: 4 stars" [ref=e1281]':
+                  - generic [ref=e1282]: "4.0"
+                - generic [ref=e1286]: North Indian • ₹1500 for two
+              - generic [ref=e1287]:
+                - generic [ref=e1293]: 5.7 km
+                - generic [ref=e1294]: "|"
+                - generic [ref=e1295]: Kilpauk, Chennai
+              - generic [ref=e1296]: Flat 20% OFF + FLAT ₹175 OFF
+        - 'link "Secret Story Secret Story Rating: 4.2 stars Asian • ₹2500 for two 6.5 km | Nungambakkam, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e1301] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/secret-story-nungambakkam
+          - generic [ref=e1303]:
+            - img "Secret Story" [ref=e1305]
+            - generic [ref=e1306]:
+              - generic [ref=e1307]: Secret Story
+              - generic [ref=e1308]:
+                - 'img "Rating: 4.2 stars" [ref=e1310]':
+                  - generic [ref=e1311]: "4.2"
+                - generic [ref=e1315]: Asian • ₹2500 for two
+              - generic [ref=e1316]:
+                - generic [ref=e1322]: 6.5 km
+                - generic [ref=e1323]: "|"
+                - generic [ref=e1324]: Nungambakkam, Chennai
+              - generic [ref=e1325]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "HOB HOB Rating: 4.4 stars North Indian • ₹2500 for two 7.3 km | Nungambakkam, Chennai Flat 55% OFF + FLAT ₹175 OFF" [ref=e1330] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/hob-nungambakkam
+          - generic [ref=e1332]:
+            - img "HOB" [ref=e1334]
+            - generic [ref=e1335]:
+              - generic [ref=e1336]: HOB
+              - generic [ref=e1337]:
+                - 'img "Rating: 4.4 stars" [ref=e1339]':
+                  - generic [ref=e1340]: "4.4"
+                - generic [ref=e1344]: North Indian • ₹2500 for two
+              - generic [ref=e1345]:
+                - generic [ref=e1351]: 7.3 km
+                - generic [ref=e1352]: "|"
+                - generic [ref=e1353]: Nungambakkam, Chennai
+              - generic [ref=e1354]: Flat 55% OFF + FLAT ₹175 OFF
+        - 'link "House Of Billa House Of Billa Rating: 4.2 stars North Indian • ₹2200 for two 7.3 km | Nungambakkam, Chennai Flat 55% OFF + FLAT ₹175 OFF" [ref=e1359] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/house-of-billa-nungambakkam
+          - generic [ref=e1361]:
+            - img "House Of Billa" [ref=e1363]
+            - generic [ref=e1364]:
+              - generic [ref=e1365]: House Of Billa
+              - generic [ref=e1366]:
+                - 'img "Rating: 4.2 stars" [ref=e1368]':
+                  - generic [ref=e1369]: "4.2"
+                - generic [ref=e1373]: North Indian • ₹2200 for two
+              - generic [ref=e1374]:
+                - generic [ref=e1380]: 7.3 km
+                - generic [ref=e1381]: "|"
+                - generic [ref=e1382]: Nungambakkam, Chennai
+              - generic [ref=e1383]: Flat 55% OFF + FLAT ₹175 OFF
+        - 'link "The Thief - Rooftop | Bar | Kitchen The Thief - Rooftop | Bar | Kitchen Rating: 3.9 stars Continental • ₹2800 for two 7.5 km | Nungambakkam, Chennai Flat 50% OFF + FLAT ₹175 OFF" [ref=e1388] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/the-thief-rooftop-bar-kitchen-nungambakkam
+          - generic [ref=e1390]:
+            - img "The Thief - Rooftop | Bar | Kitchen" [ref=e1392]
+            - generic [ref=e1393]:
+              - generic [ref=e1394]: The Thief - Rooftop | Bar | Kitchen
+              - generic [ref=e1395]:
+                - 'img "Rating: 3.9 stars" [ref=e1397]':
+                  - generic [ref=e1398]: "3.9"
+                - generic [ref=e1402]: Continental • ₹2800 for two
+              - generic [ref=e1403]:
+                - generic [ref=e1409]: 7.5 km
+                - generic [ref=e1410]: "|"
+                - generic [ref=e1411]: Nungambakkam, Chennai
+              - generic [ref=e1412]: Flat 50% OFF + FLAT ₹175 OFF
+        - 'link "After Hours Rooftop After Hours Rooftop Rating: 4.2 stars Italian • ₹1300 for two 8.6 km | T. Nagar, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e1417] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/after-hours-rooftop-t-nagar
+          - generic [ref=e1419]:
+            - img "After Hours Rooftop" [ref=e1421]
+            - generic [ref=e1422]:
+              - generic [ref=e1423]: After Hours Rooftop
+              - generic [ref=e1424]:
+                - 'img "Rating: 4.2 stars" [ref=e1426]':
+                  - generic [ref=e1427]: "4.2"
+                - generic [ref=e1431]: Italian • ₹1300 for two
+              - generic [ref=e1432]:
+                - generic [ref=e1438]: 8.6 km
+                - generic [ref=e1439]: "|"
+                - generic [ref=e1440]: T. Nagar, Chennai
+              - generic [ref=e1441]: Flat 30% OFF + FLAT ₹175 OFF
+        - 'link "Chamber Of Potions Chamber Of Potions Rating: 4.1 stars South Indian • ₹2800 for two 9 km | E Block Flat 35% OFF + FLAT ₹175 OFF" [ref=e1446] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/chamber-of-potions-anna-nagar-east
+          - generic [ref=e1448]:
+            - img "Chamber Of Potions" [ref=e1450]
+            - generic [ref=e1451]:
+              - generic [ref=e1452]: Chamber Of Potions
+              - generic [ref=e1453]:
+                - 'img "Rating: 4.1 stars" [ref=e1455]':
+                  - generic [ref=e1456]: "4.1"
+                - generic [ref=e1460]: South Indian • ₹2800 for two
+              - generic [ref=e1461]:
+                - generic [ref=e1467]: 9 km
+                - generic [ref=e1468]: "|"
+                - generic [ref=e1469]: E Block
+              - generic [ref=e1470]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "Queens Bar Queens Bar Rating: 4.3 stars North Indian • ₹1500 for two 9.1 km | T. Nagar, Chennai Flat 35% OFF + FLAT ₹175 OFF" [ref=e1475] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/queens-bar-1-t-nagar
+          - generic [ref=e1477]:
+            - img "Queens Bar" [ref=e1479]
+            - generic [ref=e1480]:
+              - generic [ref=e1481]: Queens Bar
+              - generic [ref=e1482]:
+                - 'img "Rating: 4.3 stars" [ref=e1484]':
+                  - generic [ref=e1485]: "4.3"
+                - generic [ref=e1489]: North Indian • ₹1500 for two
+              - generic [ref=e1490]:
+                - generic [ref=e1496]: 9.1 km
+                - generic [ref=e1497]: "|"
+                - generic [ref=e1498]: T. Nagar, Chennai
+              - generic [ref=e1499]: Flat 35% OFF + FLAT ₹175 OFF
+        - 'link "The Godown Bar The Godown Bar Rating: 4.4 stars Continental • ₹1300 for two 9.6 km | T. Nagar, Chennai Flat 20% OFF + FLAT ₹175 OFF" [ref=e1504] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/the-godown-bar-t-nagar
+          - generic [ref=e1506]:
+            - img "The Godown Bar" [ref=e1508]
+            - generic [ref=e1509]:
+              - generic [ref=e1510]: The Godown Bar
+              - generic [ref=e1511]:
+                - 'img "Rating: 4.4 stars" [ref=e1513]':
+                  - generic [ref=e1514]: "4.4"
+                - generic [ref=e1518]: Continental • ₹1300 for two
+              - generic [ref=e1519]:
+                - generic [ref=e1525]: 9.6 km
+                - generic [ref=e1526]: "|"
+                - generic [ref=e1527]: T. Nagar, Chennai
+              - generic [ref=e1528]: Flat 20% OFF + FLAT ₹175 OFF
+        - 'link "Zing Zing Rating: 4.3 stars North Indian • ₹2000 for two 10.4 km | Koyambedu, Chennai Flat 30% OFF + FLAT ₹175 OFF" [ref=e1533] [cursor=pointer]':
+          - /url: https://www.district.in/dining/chennai/zing-1-koyambedu
+          - generic [ref=e1535]:
+            - img "Zing" [ref=e1537]
+            - generic [ref=e1538]:
+              - generic [ref=e1539]: Zing
+              - generic [ref=e1540]:
+                - 'img "Rating: 4.3 stars" [ref=e1542]':
+                  - generic [ref=e1543]: "4.3"
+                - generic [ref=e1547]: North Indian • ₹2000 for two
+              - generic [ref=e1548]:
+                - generic [ref=e1554]: 10.4 km
+                - generic [ref=e1555]: "|"
+                - generic [ref=e1556]: Koyambedu, Chennai
+              - generic [ref=e1557]: Flat 30% OFF + FLAT ₹175 OFF
+    - generic [ref=e1562]:
+      - generic [ref=e1563]: Shop by Categories
+      - generic [ref=e1567]:
+        - link [ref=e1568] [cursor=pointer]:
+          - /url: https://www.district.in/stores/all-stores-stores-in-chennai
+          - img "All Stores QL" [ref=e1570]
+        - link [ref=e1571] [cursor=pointer]:
+          - /url: https://www.district.in/stores/footwear-stores-in-chennai
+          - img "Footwear QL" [ref=e1573]
+        - link [ref=e1574] [cursor=pointer]:
+          - /url: https://www.district.in/stores/apparel-stores-in-chennai
+          - img "Apparel QL" [ref=e1576]
+        - link [ref=e1577] [cursor=pointer]:
+          - /url: https://www.district.in/stores/accessories-stores-in-chennai
+          - img "Accessories (with banner)" [ref=e1579]
+        - link [ref=e1580] [cursor=pointer]:
+          - /url: https://www.district.in/stores/salon-wellness-stores-in-chennai
+          - img "Salon & Wellness QL" [ref=e1582]
+        - link [ref=e1583] [cursor=pointer]:
+          - /url: https://www.district.in/stores/jewellery-stores-in-chennai
+          - img "Jewellery QL" [ref=e1585]
+        - link [ref=e1586] [cursor=pointer]:
+          - /url: https://www.district.in/stores/home-furniture-stores-in-chennai
+          - img "Home & Furniture QL" [ref=e1588]
+        - link [ref=e1589] [cursor=pointer]:
+          - /url: https://www.district.in/stores/beauty-stores-in-chennai
+          - img "Beauty QL" [ref=e1591]
+  - generic [ref=e1593]:
+    - generic [ref=e1594]:
+      - generic [ref=e1595]:
+        - link "District Home" [ref=e1596] [cursor=pointer]:
+          - /url: /
+        - generic [ref=e1609]:
+          - link "Facebook" [ref=e1610] [cursor=pointer]:
+            - /url: https://www.facebook.com/districtupdates
+          - link "Instagram" [ref=e1613] [cursor=pointer]:
+            - /url: https://www.instagram.com/districtupdates/
+          - link "Twitter / X" [ref=e1618] [cursor=pointer]:
+            - /url: https://x.com/district_india
+          - link "YouTube" [ref=e1621] [cursor=pointer]:
+            - /url: https://www.youtube.com/@district.culture
+      - generic [ref=e1624]:
+        - generic [ref=e1625]: Help
+        - navigation "Help" [ref=e1626]:
+          - link "Contact Us" [ref=e1627] [cursor=pointer]:
+            - /url: /contact?utm_source=district
+          - link "Corporate Announcements" [ref=e1628] [cursor=pointer]:
+            - /url: /corporate-announcements?utm_source=district
+      - generic [ref=e1629]:
+        - generic [ref=e1630]: Quick Links
+        - navigation "Quick Links" [ref=e1631]:
+          - link "List your events" [ref=e1632] [cursor=pointer]:
+            - /url: /events/list-your-event?utm_source=district
+          - link "List your restaurant" [ref=e1633] [cursor=pointer]:
+            - /url: https://www.zomato.com/partner-with-us/new/?utm_source=district
+      - generic [ref=e1634]:
+        - generic [ref=e1635]: Useful Links
+        - navigation "Useful Links" [ref=e1636]:
+          - link "Zomato" [ref=e1637] [cursor=pointer]:
+            - /url: https://www.zomato.com/?utm_source=district
+          - link "Blinkit" [ref=e1638] [cursor=pointer]:
+            - /url: https://blinkit.com/?utm_source=district
+          - link "Feeding India" [ref=e1639] [cursor=pointer]:
+            - /url: https://www.feedingindia.org?utm_source=district
+          - link "Hyperpure" [ref=e1640] [cursor=pointer]:
+            - /url: https://www.hyperpure.com/?utm_source=district
+          - link "District MCP" [ref=e1641] [cursor=pointer]:
+            - /url: https://studio.district.in/mcp
+          - link "Eternal SBI Credit Card" [ref=e1642] [cursor=pointer]:
+            - /url: https://www.eternal.com/credit-card/?utm_source=district_web
+      - generic [ref=e1643]:
+        - generic [ref=e1644]: Download App
+        - link [ref=e1645] [cursor=pointer]:
+          - /url: https://link.district.in/DSTRKT/appicons
+          - img "QR code to download the District app" [ref=e1646]
+    - generic [ref=e1648]:
+      - paragraph [ref=e1649]: © 2026 District. All rights reserved.
+      - navigation "Footer legal links" [ref=e1651]:
+        - link "Terms & Conditions" [ref=e1652] [cursor=pointer]:
+          - /url: /policies/terms-of-service
+        - link "Privacy Policy" [ref=e1653] [cursor=pointer]:
+          - /url: /policies/privacy
+    - paragraph [ref=e1654]: By accessing this page, you confirm that you have read, understood, and agreed to our Terms of Service, Cookie Policy, Privacy Policy, and Content Guidelines.

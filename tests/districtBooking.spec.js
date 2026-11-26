@@ -77,7 +77,7 @@ test('Book one Ramayana ticket in Chennai through the payment page', async ({ br
                 && url.pathname === '/gw/consumer/profile/billing/details'
                 && response.ok();
         }, { timeout: 30_000 });
-        await page.getByRole('link', { name: /Ramayana U \| Tamil and 2 more/ }).click();
+        await page.getByRole('link', { name: /Ramayana.*U \| Tamil/ }).click();
         await districtProfileReady;
         await page.getByRole('button', { name: 'Book Tickets', exact: true }).click();
         await expect(page).toHaveURL(/\/movies\/.*-in-chennai-/, { timeout: 30_000 });
