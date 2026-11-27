@@ -1,20 +1,26 @@
-let word = "Sai Abhyankar";
+// Declared a const Variable 
+ santh = "Sai Abhyankar";
+ let leto = "Anirudh";
+ 
 
+//This is a Movie Class
 class Movie {
-  constructor( logMessage,santh) {
+  //This is a Constructor Class
+  constructor( logMessage,santho) {
   console.log(logMessage);
   this.title = santh;
-  
-
   }
-
+  //I declared a Variable in a CLass
   variable = "variable";  
+  //Function in a Class
   function1(){
+    //Created a Let variable in duncgion1
     let wordInsideAFunctions = "wordInsideAFunctions";
     return wordInsideAFunctions;
   }
 }
 
+//Create a Method1 outside a Class
 function method1(){
   console.log("This is Inside the Method Block");
   new Movie("Inside method1");

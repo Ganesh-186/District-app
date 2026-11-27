@@ -1,0 +1,2 @@
+1. Learn Map and Array
+2. Learn Two Sum

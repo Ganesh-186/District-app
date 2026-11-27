@@ -1,20 +1,26 @@
 
+const num = [2, 7, 11, 15];
 
-function twosum(nums, target) {
+const target = 5;
 
-    const seen = new Map();
-    // const arr = [2, 7, 11, 15];
-    // const target =3;
+const seen = new Map();
 
-    for(let i =0; i< nums,length; i++) {
-        let complement = target - num[i];
+seen.set(1,2);
+seen.set('reportError',4);
 
-        if (seen.has(complement)) {
-        return [seen.get(complement), i];
+console.log(seen);
+
+for(const [key, value] of seen){
+    console.log("Key : " + key,"Value : "  + value);
 }
-    }
+
+
+
+
+
+
+
+
 
 
     
-
-}
