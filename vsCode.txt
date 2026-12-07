@@ -1,0 +1,23 @@
+VsCode ShortCutKeys
+
+ctrl + click - to go inside
+
+alt + side arrow - to COming back 
+
+ctr + / - Comment
+
+Shift + alt + a - Multiline COmment
+
+
+GIT
+ To restore to the last changes.
+git restore --source=HEAD --staged --worktree -
+
+
+GIt stash with message
+ git stash push -u -m "your message" - 
+
+To remove the Stashes 
+ git stash drop stash@{0} - 
+
+ git stash clear - To clear all the Stashes

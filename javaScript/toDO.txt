@@ -1,0 +1,29 @@
+Task 1
+24 to 28
+Subtask
+
+
+
+December
+1,2,3,4 - 3 days - Objects
+7,8,9,10,11 - 4 days - Arrays, Stack
+14,15,16,17,18 Ques, CLasses
+21-25 4days
+27-1
+
+
+
+Advanced - Efforts 20 Days - Start Date Dec 2,3,4 - 7,8,9,10
+1. Objects
+2. Arrays
+3. Stack 
+4. Ques
+5. COnstructor - Done
+6. Class
+7. Promises
+8. CallBacks And Arrow Functions
+9. Functions
+
+Too Advanced
+1.Dom Handling
+2. Event Listener
