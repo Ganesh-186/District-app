@@ -1,0 +1,14 @@
+- generic [ref=f3e2]:
+  - separator [ref=f3e3]
+  - iframe [ref=f3e8]:
+    - generic [ref=f4e2]:
+      - generic [ref=f4e3]:
+        - checkbox "I'm not a robot" [ref=f4e7]
+        - generic [aria-hidden] [ref=f4e11]: I'm not a robot
+      - generic [ref=f4e12]: reCAPTCHA
+  - separator [ref=f3e9]
+  - generic [ref=f3e10]:
+    - text: About this page Our systems have detected unusual traffic from your computer network. This page checks to see if it's really you sending the requests, and not a robot.
+    - link "Why did this happen?" [ref=f3e11] [cursor=pointer]:
+      - /url: "#"
+    - generic [ref=f3e12]: "IP address: 2401:4900:88e8:9e4c:7d99:dc33:585d:21f0Time: 2026-12-05T08:51:27ZURL: https://www.google.com/search?q=Playwright+CLI&sca_esv=358ba67380bf8df3&sxsrf=AKL5yDgRBvxi6X8GbpQUVAIiusoKdSK37w%3A1796460675376&source=hp&ei=g9ATa6bsFYrBgLQPm66tkAI&iflsig=AHSINFcAAAAAaxPek6V_v3sTIqVfAT6ch22pYBH8yBAN&ved=2ahUKEwjmuaHD8buYAxWKIIAAHRtXCyIQ4dUDegQIARAN&uact=5&oq=Playwright+CLI&gs_lp=Egdnd3Mtd2l6Ig5QbGF5d3JpZ2h0IENMSUgVUABYAHAAeACQAQCYAQCgAQCqAQC4AQPIAQD4AQGYAgCgAgCYAwCSBwCgBwCyBwC4BwDCBwDIBwCACAE&sclient=gws-wiz&sei=j9ATa5x7zLnQ8Q-i3LORCg"
