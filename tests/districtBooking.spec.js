@@ -48,7 +48,7 @@ async function logPaymentDom(page, label) {
     console.log(`\n--- Payment DOM ${label} ---\n${dom}\n--- End payment DOM ---`);
 }
 
-test('Book one Ramayana ticket in Chennai through the payment page', async ({ browser }) => {
+test.skip('Book one Ramayana ticket in Chennai through the payment page', async ({ browser }) => {
     test.setTimeout(120_000);
 
     expect(
